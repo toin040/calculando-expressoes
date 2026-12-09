@@ -1,3 +1,5 @@
+INTEGRANTES: Antônio Lucas, Bismark e Mateus Carvalho
+
 # Calculando Expressões
 
 Programa que verifica se o resultado de uma equação com somas e subtrações está correto. Quando está errado, mostra o resultado correto.
